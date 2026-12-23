@@ -1,23 +1,5 @@
-<div align="center">
 
 # 🐧 Linux Cheat Sheet — шпаргалка по командам Linux
-
-<img src="IMAGE%202026-10-04%2021%3A35%3A21.jpg" alt="Linux — шпаргалка по командам" width="600">
-
-**Самая удобная шпаргалка по Linux и Bash на русском:** теория простым языком (как устроены файлы, процессы, права, память, загрузка и сеть), команды терминала, права доступа, процессы, сеть, SSH, systemd, grep/sed/awk, Vim и готовые однострочники — с примерами. А для тех, кто идёт дальше, — продвинутый уровень: Bash для профи, LVM и RAID, трассировка и производительность, ядро, безопасность, контейнеры, восстановление системы и вопросы с собеседований. И практикум: 8 пошаговых сценариев из реальной работы и 28 задач с решениями на учебном полигоне.  **[Machinelearning](https://t.me/+5Dcjn091-H9lMGUy)** — здесь мы собрали множетсво шпаргалок бесплтных курсов и лучших интсрументов для работы с ИИ в 2026 году; разбираем всё, что нужно знать в области ИИ. А здесь вся база по **[Linux](https://t.me/+jnI7_NwRnd0zY2Yy)** - примеры команд, короткие обьясняющие ролики и наглядные картинки, такие знаняи на вес золота в 2026 году!
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](#-как-помочь-проекту)
-![Language](https://img.shields.io/badge/язык-русский-blue)
-![Bash](https://img.shields.io/badge/shell-bash-4EAA25?logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/OS-Linux-FCC624?logo=linux&logoColor=black)
-
-⭐ **Поставь звезду, чтобы шпаргалка всегда была под рукой!**
-
-</div>
-
----
-
-**Для кого:** начинающие пользователи Linux, студенты, DevOps / SRE-инженеры, системные администраторы, разработчики, все, кто готовится к собеседованию или экзамену (LPIC, RHCSA, Linux+). Работает в Ubuntu, Debian, Linux Mint, CentOS, RHEL, Rocky, AlmaLinux, Fedora, Arch, Manjaro, openSUSE, WSL и на macOS (большая часть команд).
 
 ### Легенда
 
@@ -2874,38 +2856,3 @@ strace -e trace=openat ls /nonexistent 2>&1 | tail -3   # как выгляди�
 | **Drop-in** | Файл-дополнение к unit systemd (`systemctl edit`), не трогающий оригинал |
 | **chroot** | Запуск команд с другим корнем ФС — используется при восстановлении системы |
 
----
-
-## 📖 Полезные ресурсы
-
-- [The Linux Command Line](https://linuxcommand.org/tlcl.php) — бесплатная книга Уильяма Шоттса
-- [explainshell.com](https://explainshell.com) — разбор любой команды по частям
-- [tldr pages](https://tldr.sh) — короткие примеры для тысяч команд
-- [ShellCheck](https://www.shellcheck.net) — проверка bash-скриптов
-- [crontab.guru](https://crontab.guru) — редактор cron-выражений
-- [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/) — игра для практики Linux
-- [Arch Wiki](https://wiki.archlinux.org) — лучшая документация, полезна для любого дистрибутива
-- [Brendan Gregg: Linux Performance](https://www.brendangregg.com/linuxperf.html) — всё о производительности и eBPF
-- [GTFOBins](https://gtfobins.github.io) — как стандартные утилиты используют для повышения привилегий
-
----
-
-## 🤝 Как помочь проекту
-
-Нашёл ошибку или знаешь полезную команду?
-
-1. Сделай **Fork** репозитория
-2. Добавь или исправь команду (коротко, с понятным описанием)
-3. Открой **Pull Request**
-
-Идеи и вопросы — в **Issues**.
-
-<div align="center">
-
-**Если шпаргалка помогла — поставь ⭐, это помогает другим найти её!**
-
-Распространяется по лицензии **MIT**.
-
-</div>
-
-<sub>linux шпаргалка · команды linux · linux cheat sheet · bash шпаргалка · терминал linux для начинающих · команды терминала ubuntu · linux commands · shell cheatsheet · devops · sysadmin · chmod · grep · sed · awk · ssh · systemctl · journalctl · cron · vim · lvm · raid · cgroups · namespaces · selinux · docker · podman · ebpf · strace · perf · sysctl · hardening · собеседование linux</sub>
